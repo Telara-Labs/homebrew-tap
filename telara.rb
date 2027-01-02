@@ -5,20 +5,20 @@
 class Telara < Formula
   desc "Telara CLI — manage your MCP configurations"
   homepage "https://telara.dev"
-  version "0.1.66"
+  version "0.1.67"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Telara-Labs/Telara-CLI/releases/download/v0.1.66/telara_0.1.66_darwin_amd64.tar.gz"
-      sha256 "d24a3e3bbb1a29ed0c7b0d79e793c8b0db33131531fb3ef176a656369c55c910"
+      url "https://github.com/Telara-Labs/Telara-CLI/releases/download/v0.1.67/telara_0.1.67_darwin_amd64.tar.gz"
+      sha256 "556d6d4bb2645c3f50aee120aa812845f77b67aad067fc22ac8a5b184080e657"
 
       define_method(:install) do
         bin.install "telara"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Telara-Labs/Telara-CLI/releases/download/v0.1.66/telara_0.1.66_darwin_arm64.tar.gz"
-      sha256 "ad089701cc4656f072d5c83c99a96e9e8d81659300b4b67a8f1f402bf91ca488"
+      url "https://github.com/Telara-Labs/Telara-CLI/releases/download/v0.1.67/telara_0.1.67_darwin_arm64.tar.gz"
+      sha256 "be50f412d901fa875380d968bbbc88247345d469536f4771afadaf1e1d0d870f"
 
       define_method(:install) do
         bin.install "telara"
@@ -28,15 +28,15 @@ class Telara < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Telara-Labs/Telara-CLI/releases/download/v0.1.66/telara_0.1.66_linux_amd64.tar.gz"
-      sha256 "a2c06c4919b8104fa5ceeab9962e1cd420a7c572bdfb691f89b314ee04326e83"
+      url "https://github.com/Telara-Labs/Telara-CLI/releases/download/v0.1.67/telara_0.1.67_linux_amd64.tar.gz"
+      sha256 "22b25a4994e12d293f5e521986fb30bfb13446b039dd39f0ef2b40ace66133b1"
       define_method(:install) do
         bin.install "telara"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Telara-Labs/Telara-CLI/releases/download/v0.1.66/telara_0.1.66_linux_arm64.tar.gz"
-      sha256 "045b44b9626c571c7d32188b720b0912f0aa654800a14c9bf1db3c3bd1f60614"
+      url "https://github.com/Telara-Labs/Telara-CLI/releases/download/v0.1.67/telara_0.1.67_linux_arm64.tar.gz"
+      sha256 "14688d34a5eaea7f41a1f878eea2c6fef10481ca3597eed47301cb4d6413ebe7"
       define_method(:install) do
         bin.install "telara"
       end
